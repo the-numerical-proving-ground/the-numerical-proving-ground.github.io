@@ -48,7 +48,7 @@ body{margin:0;background:var(--paper);color:var(--ink);font-family:'IBM Plex Ser
    one, where a weaker tint was lost against the black; --lh: the same under the pointer); a link that breaks over two lines starts the run again on each
    line. Under the pointer the blue reaches further across the link. Where the place says that the words are links (the header, the menu, the path above a title, a
    sidebar, an index of a page's parts, a row of links to the pages of one section, the front page's section
-   headings, a chapter's link back up, the filter buttons, the front page's next steps), a link is in plain ink at
+   headings, a subject's link back up, the filter buttons, the front page's next steps), a link is in plain ink at
    rest and the run comes under the pointer. The section one is in is marked by the run and the semibold.
    (The guidance read for this: NN/g drops underlines for menus and lists of links; WCAG's G183 asks of a link
    inside a sentence that differs by colour alone a 3:1 contrast with the words around it, which one blue cannot
@@ -488,12 +488,12 @@ a.sq::after{content:"";position:absolute;inset:-8.5px}
 .tk .data{margin-top:4px}
 pre.lean{margin:6px 0 0;padding:8px 10px;overflow-x:auto;font-size:12.5px;line-height:1.5;background:color-mix(in srgb,currentColor 5%,transparent)}
 pre.lean code{font-size:inherit}
-/* the catalogue: a source as a heading, its chapters under it, entries as on the task list */
+/* the catalogue: subjects as headings, entries under them as on the task list */
 .sec .bk2{font-size:17px;line-height:1.4}
 .ch3{margin:22px 0 0;font-family:'IBM Plex Mono',ui-monospace,Menlo,Consolas,monospace;font-size:13px;line-height:1.6;font-weight:600}
 .ch3 + .tks .tk:first-child{margin-top:6px}
 .ch3 .up{margin-left:14px;font-weight:400;font-size:12px;white-space:nowrap}
-/* a chapter's heading that holds (see .holds above): part of the room over it becomes its own, so that its ground
+/* a subject's heading that holds (see .holds above): part of the room over it becomes its own, so that its ground
    reaches up to the top line */
 .js .ch3.holds{top:calc(var(--h) - 2px);margin-top:10px;padding-top:12px}
 .grp{margin:16px 0 0 24px;font-size:12px;line-height:1.6;font-weight:400;letter-spacing:.02em;color:color-mix(in srgb,currentColor 74%,transparent)}

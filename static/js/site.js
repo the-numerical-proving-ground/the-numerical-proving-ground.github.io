@@ -886,7 +886,7 @@
         }
         for (var g = groups.length - 1; g >= 0; g--) groups[g].hidden = !groups[g].querySelector('[data-item]:not([hidden])');
         if (count) count.textContent = words.length || kind ? shown + ' of ' + items.length + ' shown' : '';
-        /* the page's index of chapters or topics lists only what is still shown */
+        /* the page's index of subjects or topics lists only what is still shown */
         for (var n = 0; n < index.length; n++) {
           var id = index[n].getAttribute('href').slice(1), target = id ? document.getElementById(id) : null;
           if (target && list.contains(target)) index[n].parentNode.hidden = !!target.closest('[hidden]');
@@ -1016,7 +1016,7 @@
     var found = document.querySelectorAll('.sec, h3.ch3'), bar = document.getElementById('top'), heads = [];
     if (!found.length || !bar) return;
     for (var i = 0; i < found.length; i++) heads.push({ el: found[i], known: false, ok: false, off: 0, stuck: false, under: false, later: [] });
-    /* the later headings of a heading's own part: those after it in the element that holds it (a book's chapters,
+    /* the later headings of a heading's own part: those after it in the element that holds it (a topic's subjects,
        the reading list's topics, the next sections of a page of prose) */
     for (var a = 0; a < heads.length; a++) {
       for (var b = a + 1; b < heads.length; b++) {
@@ -1086,7 +1086,7 @@
       var h = holder(t), w = null;
       for (var i = 0; i < heads.length && !w; i++) if (heads[i].el === h) w = heads[i];
       if (!h || !w || !w.ok) return false;
-      /* its place in the page, with only its hold let go (the class also sets a chapter heading's margins, and
+      /* its place in the page, with only its hold let go (the class also sets a subject heading's margins, and
          taking the class away measured it 12px off) */
       h.style.position = 'static';
       var y = h.getBoundingClientRect().top + (window.scrollY || window.pageYOffset || 0);
