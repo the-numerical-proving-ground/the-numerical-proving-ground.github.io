@@ -733,9 +733,10 @@ body{--os0:40px;--oo0:8px}
 .sw{--w:30px;--h:16px}
 .navr .nbx{column-gap:6px}
 }
-/* a citation block wraps on a narrow window instead of being cut at its right edge (the BibTeX is still copied
-   whole); Lean statements keep their lines and scroll */
-@media (max-width:600px){pre.cite{white-space:pre-wrap;overflow-wrap:anywhere}}
+/* a citation block wraps wherever its lines do not fit instead of scrolling sideways (the BibTeX is still copied
+   whole; until 2026-12-10 it wrapped only up to 600 px, and up to about 1000 px the longest line scrolled); Lean
+   statements keep their lines and scroll */
+pre.cite{white-space:pre-wrap;overflow-wrap:anywhere}
 @media (max-width:720px){
 body{--mk:clamp(80px,calc(41.9vw - 75.8px),170px);--mk1:40px;--tp:30px;--hd1:56px;--gk:17px;--gk1:6px}
 html.js{scroll-padding-top:110px}
