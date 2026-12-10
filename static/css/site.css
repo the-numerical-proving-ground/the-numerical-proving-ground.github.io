@@ -1,15 +1,11 @@
-@font-face{font-family:'IBM Plex Mono';font-style:normal;font-weight:400;font-display:swap;src:url(../fonts/IBMPlexMono-400-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
-@font-face{font-family:'IBM Plex Mono';font-style:normal;font-weight:400;font-display:swap;src:url(../fonts/IBMPlexMono-400-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
-@font-face{font-family:'IBM Plex Mono';font-style:normal;font-weight:600;font-display:swap;src:url(../fonts/IBMPlexMono-600-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
-@font-face{font-family:'IBM Plex Mono';font-style:normal;font-weight:600;font-display:swap;src:url(../fonts/IBMPlexMono-600-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
-@font-face{font-family:'IBM Plex Serif';font-style:italic;font-weight:400;font-display:swap;src:url(../fonts/IBMPlexSerif-400-italic-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
-@font-face{font-family:'IBM Plex Serif';font-style:italic;font-weight:400;font-display:swap;src:url(../fonts/IBMPlexSerif-400-italic-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
-@font-face{font-family:'IBM Plex Serif';font-style:normal;font-weight:400;font-display:swap;src:url(../fonts/IBMPlexSerif-400-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
-@font-face{font-family:'IBM Plex Serif';font-style:normal;font-weight:400;font-display:swap;src:url(../fonts/IBMPlexSerif-400-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
-@font-face{font-family:'IBM Plex Serif';font-style:normal;font-weight:600;font-display:swap;src:url(../fonts/IBMPlexSerif-600-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
-@font-face{font-family:'IBM Plex Serif';font-style:normal;font-weight:600;font-display:swap;src:url(../fonts/IBMPlexSerif-600-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
-@font-face{font-family:'Bricolage Grotesque';font-style:normal;font-weight:800;font-display:swap;src:url(../fonts/BricolageGrotesque-800-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
-@font-face{font-family:'Bricolage Grotesque';font-style:normal;font-weight:800;font-display:swap;src:url(../fonts/BricolageGrotesque-800-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:'Noto Serif';font-style:normal;font-weight:400 800;font-display:swap;src:url(../fonts/NotoSerif-var.woff2) format('woff2');unicode-range:U+0000-00FF, U+0100-017F, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0300-0308, U+2000-206F, U+2070-209F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Noto Serif Display';font-style:normal;font-weight:400 800;font-display:swap;src:url(../fonts/NotoSerifDisplay-var.woff2) format('woff2');unicode-range:U+0000-00FF, U+0100-017F, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0300-0308, U+2000-206F, U+2070-209F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Schibsted Grotesk';font-style:normal;font-weight:400 800;font-display:swap;src:url(../fonts/SchibstedGrotesk-var.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Schibsted Grotesk';font-style:italic;font-weight:400 800;font-display:swap;src:url(../fonts/SchibstedGrotesk-italic-var.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Martian Mono';font-style:normal;font-weight:300 800;font-display:swap;font-stretch:75% 87.5%;src:url(../fonts/MartianMono-var.woff2) format('woff2');unicode-range:U+0000-00FF, U+0100-017F, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0300-0308, U+2000-206F, U+2070-209F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD, U+0370-03FF, U+2100-214F, U+2190-21FF, U+2200-22FF, U+2300-23FF, U+2500-257F, U+25A0-25FF, U+27E8-27EF, U+2016}
+@font-face{font-family:'Archivo';font-style:normal;font-weight:100 900;font-display:swap;src:url(../fonts/Archivo-var-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Archivo';font-style:italic;font-weight:100 900;font-display:swap;src:url(../fonts/Archivo-italic-var-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:100 800;font-display:swap;src:url(../fonts/JetBrainsMono-var.woff2) format('woff2');unicode-range:U+0000-00FF, U+0100-017F, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0300-0308, U+2000-206F, U+2070-209F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD, U+0370-03FF, U+2100-214F, U+2190-21FF, U+2200-22FF, U+2300-23FF, U+2500-257F, U+25A0-25FF, U+27E8-27EF, U+2016}
 /* The hub site. One stylesheet.
    Colour rule: the accent (--acc) goes on the mark, on the name (in the header and where the definition opens
    with it), on the figures of the tiles, on the small signs (the steps, the sidebar's rings, the theme switch, the
@@ -21,7 +17,7 @@
    figures, and colours the small signs and the charts' one series.
    On paper the accent is the ink.
    The headings of every page but the front page are the exception that the front page keeps out of: they are set in
-   the face of the session's slides (Bricolage Grotesque, weight 800) and run from the accent to the ink as the name
+   the display serif (the redesign of 2026-12, below, sets its face) and run from the accent to the ink as the name
    does (Max, 2026-11-17). On the light page the run starts from a darker blend of the accent and the ink (--hg0), so
    that large text keeps 3 to 1 against white (4.8 to 1 at its start, against 2.1 to 1 for the accent itself).
    Motion: nothing moves by itself. The mark shrinks as a page scrolls, and it answers the pointer and a press
@@ -40,7 +36,7 @@ html{background:var(--paper);scrollbar-gutter:stable}   /* the room of a scrollb
    not move when the menu's sheet stops its scrolling (and the window's width does not change, which sizes the mark) */
 html.js{scroll-padding-top:116px}   /* the header, and the heading that holds under it */
 [hidden]{display:none!important}
-body{margin:0;background:var(--paper);color:var(--ink);font-family:'IBM Plex Serif',Georgia,serif;font-size:17px;line-height:1.55;-webkit-font-smoothing:antialiased}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:'Schibsted Grotesk','Archivo',Georgia,serif;font-size:17px;line-height:1.55;-webkit-font-smoothing:antialiased}
 /* Links carry no underline (Max, 2026-11-26: underlines "feel very oldschool"). A link in the text wears a light run
    of the site's colours instead, from the blue at its first letter to a light tint of the blue at its last (on the
    light page from the darker blend of the blue that the headings start from, --hg0), so that the end of a long
@@ -76,7 +72,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--ink);outline-offset
 .navl a:focus-visible,.navr a:focus-visible,.navr button:focus-visible{outline-offset:-1px}
 .fm .nb{white-space:nowrap}
 .fm .cm{margin-right:.45em}
-.m,code{font-family:'IBM Plex Mono',ui-monospace,Menlo,Consolas,monospace;font-variant-numeric:tabular-nums}
+.m,code{font-family:'Martian Mono','JetBrains Mono',ui-monospace,Menlo,Consolas,monospace;font-variant-numeric:tabular-nums}
 code{font-size:.86em;overflow-wrap:break-word}
 .soft{color:color-mix(in srgb,currentColor 74%,transparent)}
 .vh{position:absolute;left:-9999px}
@@ -124,7 +120,7 @@ html.js body{min-height:calc(100vh + 280px)}
    the light page from the same blue to black. Under the pointer it answers as the mark does: a
    light follows the pointer across the letters and the side away from it is shaded (site.js sets --nx, --nl, --ns
    and --na while the pointer is on it, and nothing at rest). With keyboard focus it glows steadily, as the mark. */
-.topin .home{font-family:'IBM Plex Serif',Georgia,serif;font-size:13px;line-height:calc(13px*1.55);font-weight:600;
+.topin .home{font-family:'Schibsted Grotesk','Archivo',Georgia,serif;font-size:13px;line-height:calc(13px*1.55);font-weight:600;
   text-transform:uppercase;letter-spacing:.14em;margin-right:-.14em;color:var(--acc);white-space:nowrap}
 @supports ((-webkit-background-clip:text) or (background-clip:text)){
 .topin .home{background:
@@ -327,11 +323,11 @@ html:not(.js) .emblem:hover .mk{filter:drop-shadow(0 0 6px var(--acc)) drop-shad
 /* the part a link led to takes the focus without the browser's ring, which ran through a figure's first letters */
 .js [tabindex="-1"]:focus{outline:none}
 .sec h3{margin:0;font-size:19px;line-height:1.3;font-weight:600}
-/* The headings of every page but the front page: the page's title and its sections' headings, in the face of the
-   session's slides, Bricolage Grotesque ExtraBold, closely set, and in the name's colours: from --hg0 (the accent on the
+/* The headings of every page but the front page: the page's title and its sections' headings, in the display serif
+   (the redesign of 2026-12, below, sets its face and weight), and in the name's colours: from --hg0 (the accent on the
    dark page, a darker blend of it on the light page) to the ink. The run is as wide as the heading's own box, so the
    title takes only as much as its words need. A heading that wraps runs across its widest line. */
-.sub .ph h1,.sub .sec h2{font-family:'Bricolage Grotesque','IBM Plex Serif',Georgia,serif;font-weight:800;color:var(--ink)}
+.sub .ph h1,.sub .sec h2{font-family:'Instrument Serif','Schibsted Grotesk','Archivo',Georgia,serif;font-weight:800;color:var(--ink)}
 .sub .ph h1{flex:0 1 auto;max-width:100%;letter-spacing:-.025em}
 .sub .ph h1.long{letter-spacing:-.01em}
 .sub .sec h2{letter-spacing:0}   /* this cut (optical size 96) is drawn for large sizes: at 23px it needs no closer setting, a tighter one makes the letters touch */
@@ -427,7 +423,7 @@ a.sq::after{content:"";position:absolute;inset:-8.5px}
 .prose li{padding:3px 0}
 .prose .tw{margin-top:16px}
 .prose table{width:100%;border-collapse:collapse;font-size:14.5px;line-height:1.5}
-.prose th{text-align:left;vertical-align:bottom;font-family:'IBM Plex Mono',ui-monospace,Menlo,Consolas,monospace;font-size:12.5px;font-weight:600;padding:8px 16px 8px 0}
+.prose th{text-align:left;vertical-align:bottom;font-family:'Martian Mono','JetBrains Mono',ui-monospace,Menlo,Consolas,monospace;font-size:12.5px;font-weight:600;padding:8px 16px 8px 0}
 .prose td{vertical-align:top;padding:9px 16px 9px 0}
 .prose th:last-child,.prose td:last-child{padding-right:0}
 .prose th.r,.prose td.r{text-align:right;font-variant-numeric:tabular-nums}
@@ -479,7 +475,7 @@ a.sq::after{content:"";position:absolute;inset:-8.5px}
   -webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
 }
 @media (forced-colors:active){.stat .tnum{background:none;-webkit-text-fill-color:currentColor}}
-.stat .tlab{font-family:'IBM Plex Mono',ui-monospace,Menlo,Consolas,monospace;font-size:12.5px;line-height:1.45;
+.stat .tlab{font-family:'Martian Mono','JetBrains Mono',ui-monospace,Menlo,Consolas,monospace;font-size:12.5px;line-height:1.45;
   --la:var(--ink);--lb:var(--ink);transition:--la .26s ease-out}
 .stat:hover .tlab{--la:var(--hg0);transition-duration:.14s}
 @supports ((-webkit-background-clip:text) or (background-clip:text)){
@@ -508,7 +504,7 @@ pre.lean{margin:6px 0 0;padding:8px 10px;overflow-x:auto;font-size:12.5px;line-h
 pre.lean code{font-size:inherit}
 /* the catalogue: a source as a heading, its chapters under it, entries as on the task list */
 .sec .bk2{font-size:17px;line-height:1.4}
-.ch3{margin:22px 0 0;font-family:'IBM Plex Mono',ui-monospace,Menlo,Consolas,monospace;font-size:13px;line-height:1.6;font-weight:600}
+.ch3{margin:22px 0 0;font-family:'Martian Mono','JetBrains Mono',ui-monospace,Menlo,Consolas,monospace;font-size:13px;line-height:1.6;font-weight:600}
 .ch3 + .tks .tk:first-child{margin-top:6px}
 .ch3 .up{margin-left:14px;font-weight:400;font-size:12px;white-space:nowrap}
 /* a chapter's heading that holds (see .holds above): part of the room over it becomes its own, so that its ground
@@ -647,7 +643,7 @@ pre.lean code{font-size:inherit}
 .kb{flex:0 0 9px;height:9px;background:var(--acc)}
 .ch{display:block;width:100%;max-width:460px;height:auto;overflow:visible}
 .ch .g{stroke:currentColor;stroke-width:1;opacity:.24}
-.ch .t{font-family:'IBM Plex Mono',ui-monospace,Menlo,Consolas,monospace;font-size:11px;fill:currentColor;opacity:.74}
+.ch .t{font-family:'Martian Mono','JetBrains Mono',ui-monospace,Menlo,Consolas,monospace;font-size:11px;fill:currentColor;opacity:.74}
 .ch .t.e{opacity:1}
 .ch .l{fill:none;stroke:currentColor;stroke-width:2;stroke-linejoin:round;stroke-linecap:round;opacity:.6}
 .ch .l.d{stroke-width:1.5;stroke-dasharray:4 3}
@@ -669,7 +665,7 @@ pre.lean code{font-size:inherit}
 .data summary{cursor:pointer;font-size:13px;line-height:1.6}
 .data .mth{margin:12px 0 0;font-size:14px;line-height:1.55;max-width:80ch}
 .data h4{margin:16px 0 4px;font-size:12.5px;font-weight:600}
-.data table{border-collapse:collapse;font-family:'IBM Plex Mono',ui-monospace,Menlo,Consolas,monospace;font-size:12px;line-height:1.5}
+.data table{border-collapse:collapse;font-family:'Martian Mono','JetBrains Mono',ui-monospace,Menlo,Consolas,monospace;font-size:12px;line-height:1.5}
 .data th,.data td{text-align:right;padding:2px 14px 2px 0;font-weight:400}
 .data th:first-child{text-align:left}
 .data thead th{font-weight:600;vertical-align:bottom}
@@ -775,7 +771,7 @@ html.js{scroll-padding-top:110px}
 .prose td{border:0;padding:2px 0}
 .prose td.r{text-align:left}
 .prose td:empty{display:none}
-.prose td::before{content:attr(data-l);display:block;font-family:'IBM Plex Mono',ui-monospace,Menlo,Consolas,monospace;font-size:12px;line-height:1.5;font-weight:600}
+.prose td::before{content:attr(data-l);display:block;font-family:'Martian Mono','JetBrains Mono',ui-monospace,Menlo,Consolas,monospace;font-size:12px;line-height:1.5;font-weight:600}
 }
 /* The name stands in the header wherever it fits in the links' row beside the mark: site.js measures the row and
    sets .nn on the left group where it does not fit (a narrow window, or one of middle width at the top of a page,
@@ -843,7 +839,7 @@ html.js{scroll-padding-top:110px}
 .menu.on li:nth-child(5){transition-delay:.12s}
 .menu.on li:nth-child(6){transition-delay:.15s}
 .menu.on li:nth-child(n+7){transition-delay:.18s}
-.menu a{display:inline-block;padding:7px 0;font-family:'IBM Plex Serif',Georgia,serif;font-size:27px;line-height:1.25;letter-spacing:-.005em}
+.menu a{display:inline-block;padding:7px 0;font-family:'Schibsted Grotesk','Archivo',Georgia,serif;font-size:27px;line-height:1.25;letter-spacing:-.005em}
 html.menu-open{overflow:hidden}   /* the page under the sheet keeps still (its scrollbar's room is kept, see html) */
 @media (prefers-reduced-motion:reduce){.burger i,.menu,.menu li{transition:none}}
 @media (forced-colors:active){.burger i{background:ButtonText}}
@@ -889,7 +885,7 @@ html:not(.js) .sc-form,html:not(.js) .sc-bar,html:not(.js) .sc-wall{display:none
 .sc-pic .k.tr{right:0;top:0}
 .sc-pic .k.bl{left:0;bottom:0}
 .sc-pic .k.br{right:0;bottom:0}
-.sc-ln{margin:10px 0 0;font:600 15px/1.25 'IBM Plex Serif',Georgia,serif}
+.sc-ln{margin:10px 0 0;font:600 15px/1.25 'Schibsted Grotesk','Archivo',Georgia,serif}
 .sc-la{margin:5px 0 0;font-size:11.5px;line-height:1.45;color:color-mix(in srgb,currentColor 74%,transparent)}
 .sc-notes{margin:24px 0 0;font-size:13px;line-height:1.6}
 /* the opening word: his three points as a list of small squares (the deck's), where they are from, and the notes */
@@ -930,7 +926,7 @@ html:not(.js) .sc-form,html:not(.js) .sc-bar,html:not(.js) .sc-wall{display:none
    quill stroke under them; the count is inside the textarea, at its lower right */
 .sc-form{max-width:520px}
 @media (min-width:900px){.sc-form{max-width:none}}
-.sc-q{display:block;font:600 19px/1.3 'IBM Plex Serif',Georgia,serif}
+.sc-q{display:block;font:600 19px/1.3 'Schibsted Grotesk','Archivo',Georgia,serif}
 @media (min-width:900px){.sc-q{font-size:21px}}
 .sc-l{display:block;margin-top:24px;font-size:12.5px;line-height:1.5}
 .sc-field{position:relative;margin-top:12px}
@@ -952,7 +948,7 @@ html:not(.js) .sc-form,html:not(.js) .sc-bar,html:not(.js) .sc-wall{display:none
 .sc-ts{margin:0}
 .sc-act{margin-top:28px}
 .sc-send{position:relative;isolation:isolate;display:inline-block;min-height:52px;min-width:156px;padding:0 34px;border:0;border-radius:0;color:#111111;
-  background:none;font:800 20px/1 'Bricolage Grotesque','IBM Plex Serif',Georgia,serif;letter-spacing:.02em;cursor:pointer;
+  background:none;font:800 20px/1 'Instrument Serif','Schibsted Grotesk','Archivo',Georgia,serif;letter-spacing:.02em;cursor:pointer;
   transition:background-position .35s ease-out}
 /* the button's border is drawn by the quill (send_box in build.py writes its picture into the stylesheet) */
 .sc-send::before{content:"";position:absolute;inset:0;pointer-events:none;border:18px solid transparent;
@@ -1050,7 +1046,7 @@ html:not(.js) .sc-form,html:not(.js) .sc-bar,html:not(.js) .sc-wall{display:none
 .ev .eid{display:block;width:auto}
 .ev tbody th,.ev .op{display:block;width:auto}
 .ev td[data-f]{display:block;width:auto;padding:9px 0 0}
-.ev td[data-f]::before{content:attr(data-f);display:block;font-family:'IBM Plex Mono',ui-monospace,Menlo,Consolas,monospace;font-size:12px;line-height:1.5;font-weight:600;padding-left:20px}
+.ev td[data-f]::before{content:attr(data-f);display:block;font-family:'Martian Mono','JetBrains Mono',ui-monospace,Menlo,Consolas,monospace;font-size:12px;line-height:1.5;font-weight:600;padding-left:20px}
 .ev .strip,.ev .fn,.legend.stripkey{display:none}
 .ev td.on a.sq{display:block}
 .ev td.on .c::before{content:none}
@@ -1088,6 +1084,536 @@ details:not([open]){display:none}
 /* the Send button's quill border is drawn in the light page's ink: the dark page turns it over, as it does the tiles' boxes */
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .sc-send::before{filter:invert(1)}}
 :root[data-theme="dark"] .sc-send::before{filter:invert(1)}
+
+/* ---------- the redesign of 2026-12 (Max, from the deck's design): type and colour ----------
+   Type: the deck's text faces (Archivo for text, JetBrains Mono for labels and kickers) and, for the large type (page
+   titles, the name, section headings, the tiles' figures), a tall, narrow, high-contrast serif in capitals: Instrument
+   Serif (SIL OFL), a free face in the spirit of the display serif Max showed. Structure, frame, mark and motion are
+   the live site's.
+   Colour: blue stays who we are (mark, name, links, navigation). Vermilion, the deck's warm accent, marks what the
+   evidence measures: the series each chart is about (work on numerical methods) and the figures on the front page's
+   tiles. On white #D55E00 (3.9 to 1) fills bars and sets large figures, and #AF4A00 (5.5 to 1) any small warm text; on
+   the dark page #D55E00 (5.0 to 1) and, for small text, #EF8C1F. */
+:root{--warm:#D55E00;--warmtext:#AF4A00;--disp:'Instrument Serif','Schibsted Grotesk','Archivo',Georgia,serif}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--warmtext:#EF8C1F}}
+:root[data-theme="dark"]{--warmtext:#EF8C1F}
+body{font-family:'Schibsted Grotesk','Archivo',system-ui,sans-serif;font-size:16.5px;line-height:1.6;word-spacing:.05em}
+.m,code,pre,.ch .t{word-spacing:normal}   /* Archivo's own word space is narrow at text sizes ('work is' ran together) */
+.m,code,.ch .t{font-variant-ligatures:none}
+.sec h2,.ph h1,.sub .ph h1,.sub .sec h2{font-family:var(--disp);font-weight:400;text-transform:uppercase;letter-spacing:.012em;line-height:1.04}
+.sec h2{font-size:34px}
+.sec.sub h2{font-size:28px}
+.ph h1,.sub .ph h1{font-size:68px;letter-spacing:.01em}
+.ph h1.long,.sub .ph h1.long{font-size:46px;letter-spacing:.01em}
+.wm{font-family:var(--disp);font-weight:400;font-size:1.62em;line-height:1;letter-spacing:.035em}
+.topin .home{font-family:var(--disp);font-weight:400;font-size:15.5px;letter-spacing:.1em;margin-right:-.1em}
+.menu a{font-family:var(--disp);text-transform:uppercase;font-size:34px;letter-spacing:.02em}
+.stat .tnum{font-family:var(--disp);font-weight:400;font-size:50px;line-height:1;letter-spacing:.005em;color:var(--warm)}
+@supports ((-webkit-background-clip:text) or (background-clip:text)){
+.stat .tnum{background:
+    radial-gradient(circle 46px at var(--nx,50%) 50%,rgba(255,255,255,var(--nl,0)),rgba(255,255,255,0)),
+    linear-gradient(var(--na,90deg),rgba(0,0,0,0) 12%,rgba(0,0,0,var(--ns,0))),
+    linear-gradient(90deg,var(--warm) 30%,var(--ink));
+  -webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+}
+.ch .a{fill:var(--warm)}
+.trk i.a{background:var(--warm)}
+.kb{background:var(--warm)}
+.rows li.fo .rn,.rows li.fo .rv{color:var(--warmtext)}
+@media (max-width:720px){.ph h1,.sub .ph h1{font-size:52px}.ph h1.long,.sub .ph h1.long{font-size:38px}.sec h2{font-size:30px}.stat .tnum{font-size:40px}}
+@media (max-width:440px){.ph h1,.sub .ph h1{font-size:44px}.ph h1.long,.sub .ph h1.long{font-size:32px}.sec h2{font-size:27px}.sec.sub h2{font-size:24px}.stat .tnum{font-size:36px}.wm{font-size:1.4em}}
+
+/* ---------- the redesign of 2026-12: the display face and the bracket grammar ----------
+   Display face: Noto Serif Display at width 87.5 (SIL OFL), less condensed than Instrument Serif, tried first.
+   One bracket grammar (the deck's \corner): four separate thin grey L arms, 1 px (the stroke of the smallest mono
+   text), arm length = 2 x the inset between the arms' corner and the content. It marks figures, the mark, plates, the
+   selected sidebar item and the theme control; the quill line stays the only enclosing line (principles A1, A2, A10).
+   Crop marks at the four corners of the frame (A3, A5, A9). Selection is shown by inversion plus a glyph, never by
+   colour alone (A7). */
+:root{--disp:'Noto Serif',Georgia,serif;--brk:#565B66;--ba:14px;--bi:7px}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--brk:#8A919E}}
+:root[data-theme="dark"]{--brk:#8A919E}
+.sec h2,.ph h1,.sub .ph h1,.sub .sec h2,.wm,.topin .home,.menu a,.stat .tnum{font-family:var(--disp);font-weight:500;font-variation-settings:'wdth' 87.5}
+.sec h2,.ph h1,.sub .ph h1,.sub .sec h2{letter-spacing:.018em;line-height:1.06}
+.sec h2{font-size:29px}
+.sec.sub h2{font-size:24px}
+.ph h1,.sub .ph h1{font-size:56px;letter-spacing:.015em}
+.ph h1.long,.sub .ph h1.long{font-size:40px}
+.wm{font-size:1.34em;letter-spacing:.04em}
+.topin .home{font-size:13.5px;letter-spacing:.09em;margin-right:-.09em}
+.menu a{font-size:30px}
+.stat .tnum{font-size:44px;font-weight:500;letter-spacing:0}
+@media (max-width:720px){.ph h1,.sub .ph h1{font-size:44px}.ph h1.long,.sub .ph h1.long{font-size:34px}.sec h2{font-size:26px}.stat .tnum{font-size:36px}}
+@media (max-width:440px){.ph h1,.sub .ph h1{font-size:37px}.ph h1.long,.sub .ph h1.long{font-size:29px}.sec h2{font-size:24px}.sec.sub h2{font-size:21px}.stat .tnum{font-size:31px}.wm{font-size:1.2em}}
+
+/* the bracket grammar: on the element itself where it has no background of its own ... */
+.stat,.bk{background:
+  linear-gradient(var(--brk),var(--brk)) 0 0/var(--ba) 1px no-repeat,linear-gradient(var(--brk),var(--brk)) 0 0/1px var(--ba) no-repeat,
+  linear-gradient(var(--brk),var(--brk)) 100% 0/var(--ba) 1px no-repeat,linear-gradient(var(--brk),var(--brk)) 100% 0/1px var(--ba) no-repeat,
+  linear-gradient(var(--brk),var(--brk)) 0 100%/var(--ba) 1px no-repeat,linear-gradient(var(--brk),var(--brk)) 0 100%/1px var(--ba) no-repeat,
+  linear-gradient(var(--brk),var(--brk)) 100% 100%/var(--ba) 1px no-repeat,linear-gradient(var(--brk),var(--brk)) 100% 100%/1px var(--ba) no-repeat}
+/* ... and outside it, at the inset, where it has (an inverted item, a plate) */
+.bko{position:relative}
+.bko::after,.side a[aria-current]::after,.theme .so.on::after{content:"";position:absolute;inset:calc(var(--bi)*-1);pointer-events:none;background:
+  linear-gradient(var(--brk),var(--brk)) 0 0/var(--ba) 1px no-repeat,linear-gradient(var(--brk),var(--brk)) 0 0/1px var(--ba) no-repeat,
+  linear-gradient(var(--brk),var(--brk)) 100% 0/var(--ba) 1px no-repeat,linear-gradient(var(--brk),var(--brk)) 100% 0/1px var(--ba) no-repeat,
+  linear-gradient(var(--brk),var(--brk)) 0 100%/var(--ba) 1px no-repeat,linear-gradient(var(--brk),var(--brk)) 0 100%/1px var(--ba) no-repeat,
+  linear-gradient(var(--brk),var(--brk)) 100% 100%/var(--ba) 1px no-repeat,linear-gradient(var(--brk),var(--brk)) 100% 100%/1px var(--ba) no-repeat}
+@media (forced-colors:active){.stat,.bk{background:none;border:1px solid CanvasText}.bko::after,.side a[aria-current]::after,.theme .so.on::after{display:none}}
+
+/* the tiles: brackets in place of the quill box (the deck's figure device, Max's screenshot) */
+.stat{padding:14px 16px 13px;--ba:16px}
+.stat::before{display:none}
+.tiles{gap:22px 22px}
+/* the mark keeps its own brackets, drawn in the grammar: grey, thin, separate arms, no corner triangle */
+.emblem .br{stroke:var(--brk);stroke-width:1px}
+.emblem .ch{display:none}
+
+/* crop marks at the four corners: the frame's lines carried past the corner after a clear gap (gap 18, arm 14),
+   far enough from the quill's own overshoot that the corner never reads as a crosshair */
+.reg{position:absolute;width:32px;height:32px;pointer-events:none}
+.reg.tl{left:-32px;top:calc(100% - 32px);background:linear-gradient(var(--brk),var(--brk)) 0 100%/14px 1px no-repeat,linear-gradient(var(--brk),var(--brk)) 100% 0/1px 14px no-repeat}
+.reg.tr{right:-32px;top:calc(100% - 32px);background:linear-gradient(var(--brk),var(--brk)) 100% 100%/14px 1px no-repeat,linear-gradient(var(--brk),var(--brk)) 0 0/1px 14px no-repeat}
+.reg.bl{left:-32px;bottom:-32px;background:linear-gradient(var(--brk),var(--brk)) 0 0/14px 1px no-repeat,linear-gradient(var(--brk),var(--brk)) 100% 100%/1px 14px no-repeat}
+.reg.br{right:-32px;bottom:-32px;background:linear-gradient(var(--brk),var(--brk)) 100% 0/14px 1px no-repeat,linear-gradient(var(--brk),var(--brk)) 0 100%/1px 14px no-repeat}
+@media (max-width:1180px){.reg{display:none}}
+
+/* the sidebar: a section tracker after the deck's, with bracketed numbers and real counts; the item being read is
+   inverted (light on dark, dark on light), carries a glyph and stands in the brackets */
+.side p{letter-spacing:.14em}
+.side li{padding:0;margin:0 0 3px}
+.side a{display:flex;align-items:baseline;gap:9px;padding:5px 8px 5px 7px;line-height:1.35}
+.side a::before{content:none}
+.side .sn{flex:none;opacity:.55;font-size:10.5px;letter-spacing:.04em}
+.side .sl{flex:1;min-width:0}
+.side .sc{flex:none;opacity:.55;font-size:10.5px}
+.side ul ul{margin:2px 0 6px 34px}
+.side ul ul a{padding-top:3px;padding-bottom:3px;font-size:.94em}
+.side a[aria-current]{background:var(--ink)!important;-webkit-background-clip:border-box!important;background-clip:border-box!important;
+  -webkit-text-fill-color:var(--paper)!important;color:var(--paper);font-weight:600;margin:0 0 0 1px}
+.side a[aria-current] .sn,.side a[aria-current] .sc{opacity:1}
+.side a[aria-current] .sn::before{content:"\25B8\2009"}
+.side{padding:8px 9px 8px 8px}
+@media (forced-colors:active){.side a[aria-current]{forced-color-adjust:none;background:Highlight!important;-webkit-text-fill-color:HighlightText!important}}
+
+/* the theme control: [ DARK | LIGHT ], the active half inverted and in brackets (selection by inversion, as the
+   sidebar; Marathon's own toggles were not observed, so this is derived from its selection grammar) */
+.sw{--w:auto;--h:auto;display:inline-flex;align-items:center;border:0;padding:0;font:600 10px/1 'Martian Mono','JetBrains Mono',ui-monospace,monospace;
+  letter-spacing:.1em;text-transform:uppercase;width:auto;height:auto;background:none}
+.sw .sb{font-weight:400;opacity:.6;padding:0 1px}
+.sw .so{position:relative;padding:4px 5px 3.5px;color:var(--ink)}
+.sw .sd{margin-right:1px}
+.theme[aria-checked="true"] .sd,.theme[aria-checked="false"] .sl{background:var(--ink);color:var(--paper)}
+.theme[aria-checked="true"] .sd::after,.theme[aria-checked="false"] .sl::after{content:"";position:absolute;inset:-4px;pointer-events:none;--ba:7px;background:
+  linear-gradient(var(--brk),var(--brk)) 0 0/var(--ba) 1px no-repeat,linear-gradient(var(--brk),var(--brk)) 0 0/1px var(--ba) no-repeat,
+  linear-gradient(var(--brk),var(--brk)) 100% 0/var(--ba) 1px no-repeat,linear-gradient(var(--brk),var(--brk)) 100% 0/1px var(--ba) no-repeat,
+  linear-gradient(var(--brk),var(--brk)) 0 100%/var(--ba) 1px no-repeat,linear-gradient(var(--brk),var(--brk)) 0 100%/1px var(--ba) no-repeat,
+  linear-gradient(var(--brk),var(--brk)) 100% 100%/var(--ba) 1px no-repeat,linear-gradient(var(--brk),var(--brk)) 100% 100%/1px var(--ba) no-repeat}
+.theme[aria-checked="true"] .sl,.theme[aria-checked="false"] .sd{opacity:.62}
+.theme:hover .so{opacity:1}
+.sw-s,.sw-m,.sw-k{display:none}
+/* where the row is tight (601 to 960 px, where Max's window often is) the halves show their initials, D and L, at the
+   old switch's size; phones, with room at the header's left end, and wider windows show the words */
+@media (min-width:601px) and (max-width:960px){.sw .sx{display:none}.sw{font-size:9px;letter-spacing:0}.sw .so{padding:3px 4px 2.5px}.sw .sb{display:none}}
+@media (forced-colors:active){.theme[aria-checked="true"] .sd,.theme[aria-checked="false"] .sl{forced-color-adjust:none;background:Highlight;color:HighlightText}}
+
+/* ---------- record R5: the viewer, a native dialog over the whole window, the plate fitted, zoom by buttons too ---------- */
+.a3v{position:fixed;inset:0;width:100vw;height:100svh;max-width:none;max-height:none;margin:0;padding:0;border:0;background:var(--sur,#0b0e19);
+  color:#f4f4f1;grid-template-rows:auto minmax(0,1fr) auto;overflow:hidden}
+.a3v[open]{display:grid}
+.a3v::backdrop{background:#05060a}
+.a3v-top{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 20px;padding:16px 24px 6px}
+.a3v-t{margin:0;font-family:var(--disp);font-weight:500;font-variation-settings:'wdth' 87.5;text-transform:uppercase;letter-spacing:.02em;font-size:28px;line-height:1.1;outline:none}
+.a3v-sat{margin:0;font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;opacity:.74;word-spacing:normal}
+.a3v-live{position:absolute;width:1px;height:1px;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.a3v-stage{position:relative;overflow:hidden;touch-action:none;cursor:grab}
+.a3v-stage:active{cursor:grabbing}
+.a3v-i{position:absolute;left:0;top:0;transform-origin:0 0;user-select:none;-webkit-user-drag:none;max-width:none}
+.a3v-bar{display:flex;flex-wrap:wrap;justify-content:center;gap:6px;padding:8px 16px 16px}
+.a3v-bar button{min-width:44px;min-height:44px;padding:0 12px;background:none;border:0;color:#f4f4f1;font:600 12px/1 'Martian Mono','JetBrains Mono',ui-monospace,monospace;
+  letter-spacing:.08em;text-transform:uppercase;cursor:pointer}
+.a3v-bar button:hover,.a3v-bar button:focus-visible{background:#f4f4f1;color:#0d0d0d;outline:2px solid #f4f4f1;outline-offset:2px}
+/* the morph from the page to the viewer and back: 1.2 s open, 1.0 s close, nothing under reduced motion */
+::view-transition-group(a3plate){animation-duration:1.2s;animation-timing-function:cubic-bezier(.76,0,.24,1)}
+html.a3-closing::view-transition-group(a3plate){animation-duration:1s;animation-timing-function:cubic-bezier(.65,0,.35,1)}
+::view-transition-old(root),::view-transition-new(root){animation-duration:.5s}
+@media (prefers-reduced-motion:reduce){::view-transition-group(*),::view-transition-old(*),::view-transition-new(*){animation:none!important}}
+@media (max-width:600px){.a3v-t{font-size:22px}}
+/* the tracker needs a wider column for its numbers and counts */
+@media (min-width:1040px){.cols{grid-template-columns:minmax(0,1fr) 236px;column-gap:34px}}
+.side a{gap:7px;padding:4px 7px 4px 6px}
+.side .sn,.side .sc{font-size:10px}
+.side ul ul{margin-left:30px}
+.side ul ul .sc{opacity:.45}
+
+/* ---------- the redesign of 2026-12: the name, the warm colours, the hairline frame ----------
+   Max: the full name in the header was not very readable (TNPG is better); bracketed kickers, codes and figure rows on
+   the frame's edge are unnecessary labels; R5 is a full-screen room; the orange matches the deck per theme; the frame
+   is drawn in hairlines with corner marks (html.hairline, set by build.py), in Marathon's register. */
+/* the header shows TNPG, as the live site does, heavier for legibility; the full name stays in the body text */
+.navl.full .home .nf{display:none}
+.navl.full .home .ns,.topin .home .ns{display:inline}
+.topin .home{font-family:var(--disp);font-weight:700;font-variation-settings:'wdth' 100;font-size:14px;letter-spacing:.14em;margin-right:-.14em}
+/* the deck's warm colours, per theme: on the dark page amber (#D28A1E for chart marks and figures, #FFB454 where it
+   means failure), on the light page vermilion (#D55E00 marks, #EF8C1F and #FCB86A lighter steps, #AF4A00 warm text) */
+:root{--warm:#D55E00;--warm2:#EF8C1F;--warm3:#FCB86A;--warmtext:#AF4A00;--fail:#AF4A00}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--warm:#D28A1E;--warmtext:#D28A1E;--fail:#FFB454}}
+:root[data-theme="dark"]{--warm:#D28A1E;--warmtext:#D28A1E;--fail:#FFB454}
+/* the sidebar: titles only; the item being read is inverted and carries a glyph, nothing else */
+/* the theme control: its two words, the active one inverted; no brackets */
+.reg{display:none}
+/* ---- frame variant B: crisp 1 px hairlines in the deck's grey, and a crosshair at each corner whose span is twice
+   its inset (10 px each way); the section and row rules become hairlines too; the mark and its motion are unchanged */
+html.hairline .q use,html.hairline .qh path{display:none}
+html.hairline .qb,html.hairline .qtl,html.hairline .qtr,html.hairline .qh{background:linear-gradient(var(--brk),var(--brk)) 0 50%/100% 1px no-repeat}
+html.hairline .ql,html.hairline .qr{background:linear-gradient(var(--brk),var(--brk)) 50% 0/1px 100% no-repeat}
+html.hairline .stub{display:none}
+html.hairline .reg{display:block;position:absolute;width:var(--fa);height:var(--fa);pointer-events:none;--fi:8px;--fa:16px}
+html.hairline .reg.tl{left:calc(var(--fi)*-1);top:calc(100% - var(--fi));background:linear-gradient(var(--brk),var(--brk)) 0 0/100% 1px no-repeat,linear-gradient(var(--brk),var(--brk)) 0 0/1px 100% no-repeat}
+html.hairline .reg.tr{right:calc(var(--fi)*-1);left:auto;top:calc(100% - var(--fi));background:linear-gradient(var(--brk),var(--brk)) 100% 0/100% 1px no-repeat,linear-gradient(var(--brk),var(--brk)) 100% 0/1px 100% no-repeat}
+html.hairline .reg.bl{left:calc(var(--fi)*-1);bottom:calc(var(--fi)*-1);top:auto;background:linear-gradient(var(--brk),var(--brk)) 0 100%/100% 1px no-repeat,linear-gradient(var(--brk),var(--brk)) 0 100%/1px 100% no-repeat}
+html.hairline .reg.br{right:calc(var(--fi)*-1);left:auto;bottom:calc(var(--fi)*-1);top:auto;background:linear-gradient(var(--brk),var(--brk)) 100% 100%/100% 1px no-repeat,linear-gradient(var(--brk),var(--brk)) 100% 100%/1px 100% no-repeat}
+@media (max-width:760px){html.hairline .reg{--fi:6px;--fa:12px}}
+
+/* ---- record R5 as a full-screen room: no frame, no header; each plate edge to edge on its own dark ground ---- */
+body.bare{margin:0;background:#07080c;color:#f4f4f1;font-family:'Schibsted Grotesk','Archivo',system-ui,sans-serif}
+html:has(.a4){scroll-snap-type:y proximity}
+.a4-pl{position:relative;min-height:100svh;display:flex;flex-direction:column;background:var(--sur);overflow:hidden;isolation:isolate;scroll-snap-align:start}
+.a4-halo{position:absolute;inset:-10%;z-index:-1;background-size:cover;background-position:center;filter:blur(60px) saturate(1.15);opacity:.45;pointer-events:none}
+.a4-stage{height:calc(100svh - 112px);min-height:300px;display:flex;align-items:center;justify-content:center;padding:26px 84px 8px;container-type:size;box-sizing:border-box}
+.a4-fig{margin:0;width:min(100cqw,calc(100cqh*var(--r)));aspect-ratio:var(--r)}
+.a4-open{display:block;width:100%;height:100%;padding:0;margin:0;border:0;background:none;cursor:zoom-in}
+.a4-open:focus-visible{outline:2px solid #f4f4f1;outline-offset:6px}
+.a4-open img{display:block;width:100%;height:100%;object-fit:contain}
+.a4-cap{padding:8px 84px 24px;text-align:center}
+.a4-cap h2{margin:0 0 4px;font-family:var(--disp);font-weight:500;font-variation-settings:'wdth' 87.5;font-size:25px;line-height:1.15;letter-spacing:.005em;color:#f4f4f1}
+.a4-cap p{margin:0 auto;max-width:620px;font-size:16px;line-height:1.5;color:#c9ccd3}
+.a4-more{margin:6px auto 0;max-width:620px;text-align:left;font-size:15px;line-height:1.55;color:#c9ccd3}
+.a4-more summary{cursor:pointer;text-align:center;font-size:13px;color:#a7acb8;list-style:none;padding:6px;min-height:24px}
+.a4-more summary::-webkit-details-marker{display:none}
+.a4-more summary:hover,.a4-more summary:focus-visible{color:#f4f4f1}
+.a4-more[open] summary{margin-bottom:4px}
+/* the one small sidebar: the way back, and the plates; the plate in view inverted with a glyph */
+.a4-side{position:fixed;left:14px;top:50%;transform:translateY(-50%);z-index:20;display:flex;flex-direction:column;align-items:flex-start;gap:12px;font:500 12px/1.3 'Schibsted Grotesk','Archivo',sans-serif}
+.a4-side a{background:none!important;-webkit-text-fill-color:currentColor;color:#f4f4f1;text-decoration:none}
+.a4-home{font-family:var(--disp);font-weight:700;font-variation-settings:'wdth' 100;font-size:13px;letter-spacing:.14em;padding:6px 7px;opacity:.85}
+.a4-home:hover,.a4-home:focus-visible{opacity:1}
+.a4-side ol{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:2px}
+.a4-side ol a{display:flex;gap:9px;align-items:baseline;padding:5px 8px;min-height:24px;opacity:.55}
+.a4-side ol a:hover,.a4-side ol a:focus-visible{opacity:1;outline:none;box-shadow:inset 0 0 0 1px rgba(244,244,241,.6)}
+.a4-rn{font-family:var(--disp);font-weight:500;font-size:13px;min-width:2.6em}
+.a4-st{display:none}
+.a4-side:hover .a4-st,.a4-side:focus-within .a4-st{display:inline}
+.a4-side:hover ol,.a4-side:focus-within ol{background:rgba(7,8,12,.86);padding:4px}
+.a4-side ol a[aria-current]{background:#f4f4f1!important;color:#0b0e19;-webkit-text-fill-color:#0b0e19;opacity:1}
+.a4-side ol a[aria-current] .a4-rn::before{content:"\25B8\2009"}
+.a4-tog{display:none}
+@media (max-width:760px){
+  .a4-side{top:10px;left:10px;transform:none;flex-direction:row;align-items:center;gap:6px;flex-wrap:wrap;max-width:calc(100vw - 20px)}
+  .a4-tog{display:block;font:500 13px/1 'Schibsted Grotesk','Archivo',sans-serif;color:#f4f4f1;background:rgba(7,8,12,.6);border:1px solid rgba(244,244,241,.4);padding:8px 10px;min-height:36px;cursor:pointer}
+  .a4-tog[aria-expanded="true"]{background:#f4f4f1;color:#0b0e19}
+  .a4-side ol{display:none;width:100%}
+  .a4-side.open ol{display:flex;background:rgba(7,8,12,.94);padding:6px}
+  .a4-side.open .a4-st{display:inline}
+  .a4-side:hover ol:not(:only-child){background:none}
+  .a4-stage{height:calc(100svh - 128px);padding:58px 12px 6px}
+  .a4-cap{padding:8px 16px 20px}
+  .a4-cap h2{font-size:21px}
+}
+/* the viewer on this page: plain text */
+.a4v .a3v-t{text-transform:none;letter-spacing:.005em}
+.a4v .a3v-sat{text-transform:none;letter-spacing:0;font:400 15px/1.45 'Schibsted Grotesk','Archivo',sans-serif;opacity:.85}
+.a4v .a3v-bar button{font:500 14px/1 'Schibsted Grotesk','Archivo',sans-serif;text-transform:none;letter-spacing:0}
+html:has(body.bare){background:#07080c;color-scheme:dark}
+
+/* ---------- record R5: the plates large, captions on the plate's own left edge, a sidebar that unfolds ----------
+   Max: "make the images even larger if you can"; "the text below them should be aligned to the left margin of the
+   image, not in the middle"; "the side menu on the left, when hovered over, should appear with an animation". */
+.a4-pl{--pl:76px;--pr:10px;container-type:inline-size;padding:0 var(--pr) 0 var(--pl);align-items:center;box-sizing:border-box}
+/* the plate takes the whole window height, or the whole width left of the sidebar's strip, whichever binds first;
+   the figure is sized to the plate's own aspect ratio, so its box is the drawn image (uncropped) */
+.a4-stage{height:100svh;min-height:0;width:100%;padding:0;container-type:normal;display:flex;align-items:center;justify-content:center}
+.a4-fig{width:min(100cqw,calc(100svh*var(--r)));aspect-ratio:var(--r);flex:none}
+/* the caption has the plate's width and so starts at its left edge */
+.a4-cap{width:min(100cqw,calc(100svh*var(--r)));padding:14px 0 30px;text-align:left;box-sizing:border-box}
+.a4-cap p,.a4-more{margin-left:0;margin-right:0}
+.a4-more summary{text-align:left;padding-left:0}
+@media (max-width:760px){.a4-pl{--pl:8px;--pr:8px}.a4-stage{height:100svh;padding:0}.a4-cap{padding:12px 0 26px}}
+/* the sidebar unfolds from the left edge: a panel that opens from a narrow strip, and the plate titles following in a
+   short stagger (220 ms, ease-out; closing reverses, a little quicker); keyboard focus opens it too */
+.a4-side:hover ol,.a4-side:focus-within ol{background:none;padding:0}
+.a4-side ol{position:relative;isolation:isolate}
+.a4-side ol::before{content:"";position:absolute;inset:-5px -6px;z-index:-1;background:rgba(7,8,12,.88);
+  box-shadow:inset 0 0 0 1px rgba(138,145,158,.35);transform-origin:0 50%;transform:scaleX(.18);opacity:0;
+  transition:transform .18s cubic-bezier(.4,0,.6,1),opacity .14s ease-in}
+.a4-side:hover ol::before,.a4-side:focus-within ol::before{transform:none;opacity:1;transition:transform .22s cubic-bezier(.2,.7,.2,1),opacity .16s ease-out}
+.a4-st{display:inline-block;max-width:0;overflow:hidden;white-space:nowrap;vertical-align:bottom;opacity:0;transform:translateX(-8px);
+  transition:max-width .16s cubic-bezier(.4,0,.6,1),opacity .12s ease-in,transform .16s cubic-bezier(.4,0,.6,1)}
+.a4-side:hover .a4-st,.a4-side:focus-within .a4-st{display:inline-block;max-width:18em;opacity:1;transform:none;
+  transition:max-width .24s cubic-bezier(.2,.7,.2,1),opacity .2s ease-out,transform .22s cubic-bezier(.2,.7,.2,1)}
+.a4-side:hover li:nth-child(2) .a4-st,.a4-side:focus-within li:nth-child(2) .a4-st{transition-delay:18ms}
+.a4-side:hover li:nth-child(3) .a4-st,.a4-side:focus-within li:nth-child(3) .a4-st{transition-delay:36ms}
+.a4-side:hover li:nth-child(4) .a4-st,.a4-side:focus-within li:nth-child(4) .a4-st{transition-delay:54ms}
+.a4-side:hover li:nth-child(5) .a4-st,.a4-side:focus-within li:nth-child(5) .a4-st{transition-delay:72ms}
+.a4-side:hover li:nth-child(6) .a4-st,.a4-side:focus-within li:nth-child(6) .a4-st{transition-delay:90ms}
+.a4-side:hover li:nth-child(7) .a4-st,.a4-side:focus-within li:nth-child(7) .a4-st{transition-delay:108ms}
+.a4-side:hover li:nth-child(8) .a4-st,.a4-side:focus-within li:nth-child(8) .a4-st{transition-delay:126ms}
+@media (max-width:760px){
+  .a4-side ol::before{display:none}
+  .a4-side.open ol{background:rgba(7,8,12,.94)}
+  .a4-side.open .a4-st{max-width:18em;opacity:1;transform:none}
+  .a4-side:hover .a4-st,.a4-side:focus-within .a4-st{max-width:0;opacity:0}
+  .a4-side.open:hover .a4-st,.a4-side.open:focus-within .a4-st{max-width:18em;opacity:1}
+}
+@media (prefers-reduced-motion:reduce){.a4-side ol::before,.a4-st{transition:none!important}}
+/* the band is no taller than its plate: full window height for a plate that is tall enough, and for a wide plate
+   (or on a phone) exactly the plate's height at full width, so no empty band sits around it */
+.a4-stage{height:min(100svh,calc(100cqw / (var(--r))))}
+@media (max-width:760px){.a4-stage{height:min(100svh,calc(100cqw / (var(--r))));margin-top:56px}}
+.a4-pl{min-height:0}
+
+/* ---------- the theme switch slides ----------
+   Max: switching must slide, the inverted block moving from one half to the other, so the change feels physical.
+   The block is its own element (.sk) under the two words; site.js sets its place and size from the active half
+   (--kx, --ky, --kw, --kh). With view transitions the block and the two words are lifted into their own layers: the
+   block slides (200 ms, ease-out) while the words and the whole page crossfade in step. Without them the block
+   slides by a CSS transition and the page changes at once; under reduced motion everything is instant. */
+.sw{position:relative}
+.sw .sk{position:absolute;left:0;top:0;width:var(--kw,0);height:var(--kh,0);transform:translate(var(--kx,0),var(--ky,0));
+  background:var(--ink);pointer-events:none;z-index:0;
+  transition:transform .2s cubic-bezier(.2,.7,.2,1),width .2s cubic-bezier(.2,.7,.2,1),height .2s cubic-bezier(.2,.7,.2,1),background-color .2s ease-out}
+.sw .sk::after{content:"";position:absolute;inset:-4px;pointer-events:none;--ba:7px;background:
+  linear-gradient(var(--brk),var(--brk)) 0 0/var(--ba) 1px no-repeat,linear-gradient(var(--brk),var(--brk)) 0 0/1px var(--ba) no-repeat,
+  linear-gradient(var(--brk),var(--brk)) 100% 0/var(--ba) 1px no-repeat,linear-gradient(var(--brk),var(--brk)) 100% 0/1px var(--ba) no-repeat,
+  linear-gradient(var(--brk),var(--brk)) 0 100%/var(--ba) 1px no-repeat,linear-gradient(var(--brk),var(--brk)) 0 100%/1px var(--ba) no-repeat,
+  linear-gradient(var(--brk),var(--brk)) 100% 100%/var(--ba) 1px no-repeat,linear-gradient(var(--brk),var(--brk)) 100% 100%/1px var(--ba) no-repeat}
+.sw .so{z-index:1;transition:color .2s ease-out,opacity .2s ease-out}
+.sw .sb{position:relative;z-index:1}
+.sw.sk-on .so{background:none!important}
+.sw.sk-on .so::after{content:none!important}
+.sw:not(.sk-on) .sk,.sw.sk-np .sk{transition:none}
+.sw:not(.sk-on) .sk{display:none}
+html.vt-theme .sw .sk,html.vt-theme .sw .so{transition:none}
+html.vt-theme::view-transition-group(*){animation-duration:.2s;animation-timing-function:cubic-bezier(.2,.7,.2,1)}
+html.vt-theme::view-transition-old(*),html.vt-theme::view-transition-new(*){animation-duration:.2s;animation-timing-function:ease-out}
+html.vt-theme::view-transition-old(root),html.vt-theme::view-transition-new(root){animation-duration:.2s}
+@media (prefers-reduced-motion:reduce){.sw .sk,.sw .so{transition:none!important}}
+@media (forced-colors:active){.sw .sk{forced-color-adjust:none;background:Highlight}.theme[aria-checked="true"] .sw.sk-on .sd,.theme[aria-checked="false"] .sw.sk-on .sl{forced-color-adjust:none;color:HighlightText}}
+
+/* ---------- record R5: one plate per band at every width, and a description that unfolds ---------- */
+/* the description: a real disclosure; the box carries the site's bracket grammar (corner L brackets 7 px outside a
+   hairline box, arms 14 px), on the plate's own tinted ground; it unfolds by height and its text follows a beat later */
+.a4-more{margin:8px 0 0;max-width:none}
+.a4-dt{display:inline-flex;align-items:center;gap:8px;font:500 13px/1 'Schibsted Grotesk','Archivo',sans-serif;color:#a7acb8;background:none;border:0;
+  padding:6px 0;min-height:24px;cursor:pointer}
+.a4-dt::after{content:"+";font:400 13px/1 'Martian Mono','JetBrains Mono',monospace;display:inline-block;transition:transform .22s cubic-bezier(.2,.7,.2,1)}
+.a4-dt[aria-expanded="true"]::after{transform:rotate(45deg)}
+.a4-dt:hover,.a4-dt:focus-visible{color:#f4f4f1}
+.a4-dt:focus-visible{outline:1px solid #f4f4f1;outline-offset:3px}
+html:not(.a3-js) .a4-dt{display:none}
+.a4-db{--bi:7px;--ba:14px;--bk:#8A919E;margin:6px calc(var(--bi)*-1) 0;padding:var(--bi);overflow:hidden;box-sizing:border-box;background:
+  linear-gradient(var(--bk),var(--bk)) 0 0/var(--ba) 1px no-repeat,linear-gradient(var(--bk),var(--bk)) 0 0/1px var(--ba) no-repeat,
+  linear-gradient(var(--bk),var(--bk)) 100% 0/var(--ba) 1px no-repeat,linear-gradient(var(--bk),var(--bk)) 100% 0/1px var(--ba) no-repeat,
+  linear-gradient(var(--bk),var(--bk)) 0 100%/var(--ba) 1px no-repeat,linear-gradient(var(--bk),var(--bk)) 0 100%/1px var(--ba) no-repeat,
+  linear-gradient(var(--bk),var(--bk)) 100% 100%/var(--ba) 1px no-repeat,linear-gradient(var(--bk),var(--bk)) 100% 100%/1px var(--ba) no-repeat}
+.a4-dbx{border:1px solid rgba(138,145,158,.42);background:color-mix(in srgb,var(--sur,#0b0e19) 92%,#fff);padding:14px 16px 4px}
+.a4-dbi{font-size:15px;line-height:1.55;color:#c9ccd3}
+.a4-dbi p{margin:0 0 10px}
+.a3-js .a4-dbi{opacity:0;transform:translateY(-6px);transition:opacity .12s ease-in,transform .12s ease-in}
+.a3-js .a4-db.shown .a4-dbi{opacity:1;transform:none;transition:opacity .2s ease-out .09s,transform .22s cubic-bezier(.2,.7,.2,1) .09s}
+.a4-db.anim{transition:height .24s cubic-bezier(.2,.7,.2,1)}
+.a4-db.anim.closing{transition:height .2s cubic-bezier(.4,0,.6,1) .06s}
+@media (prefers-reduced-motion:reduce){.a4-db,.a4-dbi,.a4-dt::after{transition:none!important}}
+/* the atlas's sidebar titles in the label face */
+.a4-side{font:500 11.5px/1.3 'Martian Mono','JetBrains Mono',monospace}
+/* the header's links are tight between 601 and 960 px: Martian Mono at its condensed width there (75; labels elsewhere
+   keep 87.5), which holds the row of links to the live site's line breaks */
+.navl,.navr{font-stretch:75%}
+
+/* ---------- display type ----------
+   Max on Noto Serif at weight 500: "maybe not this bold of a font; something in between". One family at two optical
+   sizes: the display cut for page titles, 44 to 56 px, where its thin strokes hold; the text cut for section headings,
+   smaller titles and the header's TNPG; weight 450 for headings. Phones (page titles 37 px) keep the text cut. */
+.sec h2,.sub .sec h2,.wm,.menu a,.stat .tnum,.a4-cap h2,.a3v-t,.ph h1,.sub .ph h1{font-weight:450}
+@media (min-width:601px){.ph h1,.sub .ph h1{font-family:'Noto Serif Display','Noto Serif',Georgia,serif;font-variation-settings:'wdth' 87.5}}
+
+/* ---------- the frame's corners as registration marks ----------
+   Every frame line lies on whole pixels and ends exactly at the corner pixel (left and top: the first column and row
+   inside the frame; right and bottom: the last), and the four corners carry one identical mark centred on that pixel:
+   a 1 px crosshair whose arms reach 2 x inset (16 px; 12 px on phones) each way. Crosshairs register the frame; L
+   brackets keep bounding content (the mark, tiles, plates, the sidebar's selection, the switch). */
+html.hairline .ql{height:100%;background:linear-gradient(var(--brk),var(--brk)) 7px 0/1px 100% no-repeat}
+html.hairline .qr{height:100%;background:linear-gradient(var(--brk),var(--brk)) 6px 0/1px 100% no-repeat}
+html.hairline .qb{background:linear-gradient(var(--brk),var(--brk)) 8px 6px/calc(100% - 13px) 1px no-repeat}
+html.hairline .qtl{background:linear-gradient(var(--brk),var(--brk)) 7px 7px/calc(100% - 7px) 1px no-repeat}
+html.hairline .qtr{transform:none;background:linear-gradient(var(--brk),var(--brk)) 0 7px/calc(100% - 6px) 1px no-repeat}
+html.hairline .reg:is(.tl,.tr,.bl,.br){--a:16px;--i:8px;--c:var(--brk);display:block;position:absolute;pointer-events:none;
+  width:calc(var(--a)*2 + 1px);height:calc(var(--a)*2 + 1px);right:auto;bottom:auto;
+  background:linear-gradient(var(--c),var(--c)) 0 var(--a)/100% 1px no-repeat,linear-gradient(var(--c),var(--c)) var(--a) 0/1px 100% no-repeat}
+@media (max-width:760px){html.hairline .reg:is(.tl,.tr,.bl,.br){--a:12px;--i:6px}}
+html.hairline .reg.tl{left:calc(var(--a)*-1);top:calc(100% - var(--a))}
+html.hairline .reg.tr{left:auto;right:calc(var(--a)*-1);top:calc(100% - var(--a))}
+html.hairline .reg.bl{left:calc(var(--a)*-1);top:auto;bottom:calc(var(--a)*-1)}
+html.hairline .reg.br{left:auto;top:auto;right:calc(var(--a)*-1);bottom:calc(var(--a)*-1)}
+html.hairline .qh{background:linear-gradient(var(--brk),var(--brk)) 0 7px/100% 1px no-repeat}   /* whole pixels, as the frame */
+
+/* no jump when a description opens (Max: "There's a weird jump when I click Description"). Measured with real clicks: two causes. (1) The page's
+   proximity scroll snapping re-snapped when the opened box made the band taller (up to 300 px). (2) Scroll anchoring
+   chose the blurred halo behind the plate as its anchor; the halo is inset by -10% of the band's height, so as the band
+   grew its top rose and the browser scrolled to follow it (17 to 30 px, in step with the animation). No snapping on
+   this page, and the halo is never an anchor: the box now grows downward with the clicked button still. */
+html:has(.a4){scroll-snap-type:none}
+.a4-pl{scroll-snap-align:none}
+.a4-halo{overflow-anchor:none}
+
+/* ---------- spacing tokens ----------
+   Max: "Review spacing between sections and overall on the website. Make sure it does not look odd." One unit u is the
+   body line height (16.5 px x 1.6 = 26 px); the gaps are 0.25u, 0.5u, 1u, 2u and 3u (the front page's introduction to
+   its first section; only the page top, which clears the ring, is larger). A heading sits closer to its own content
+   (0.5u) than to the divider above it (1u); sections are 2u apart; list rows have 0.5u above and below each divider. */
+:root{--u:26px;--s0:6.5px;--s1:13px;--s2:26px;--s3:52px;--s4:78px}
+.sec,.prose .sec,.stats .sec,.fig .sec,.sc .sec,.result-group .sec,.result-browse .sec{margin-top:calc(var(--s3) - 1px)}
+.sec,.sec.sub{padding-top:calc(var(--s2) + 2px)}
+.prose.lead{margin-bottom:0}
+.prose.lead p:first-child,.prose .sec + p,.sec + .prose > p:first-child{margin-top:var(--s1)}
+.prose p{margin-top:var(--s1)}
+.lede p{margin-bottom:var(--s1)}
+.prose .sec + p{margin-top:calc(var(--s1) + 3px)}
+/* list rows: 0.5u above and below every divider; 1u from an introduction to the first row; 0.25u title to description */
+.row{padding:calc(var(--s1) - 1px) 0 var(--s1)}
+.row:last-child{padding-bottom:0}
+.prose.lead + .row{margin-top:var(--s1)}
+/* a page title: 0.5u to its rule, 1u from the rule to the first block; a list's top rule: 0.5u above and below */
+.ph.plain{padding-bottom:calc(var(--s1) + 7px)}
+.ph + .prose > p:first-child,.ph + .lst,.ph + ul,.ph + .prose > ul:first-child,.ph + ul.links{margin-top:var(--s2)!important}
+.prose + .lst{margin-top:var(--s1)}
+/* text to a figure, code or the figure tiles: 1u */
+.prose pre{margin-top:var(--s2);margin-bottom:0}
+.prose pre + p{margin-top:var(--s2)}
+.prose > .sec:first-child,.prose > .part:first-child > .sec:first-child{margin-top:calc(var(--s3) - 1px)}
+.prose details{margin-top:var(--s1)}
+/* the front page: the introduction's parts 1u apart, 3u from it to the first section */
+.fh{gap:var(--s2);padding-bottom:var(--s2)}
+.lede{margin-top:0}
+.lede p:last-child{margin-bottom:0}
+.colm > section:first-child > .sec{margin-top:calc(var(--s4) - 1px)}
+.sec + .links.inline,.sec + ul{margin-top:var(--s1)}
+/* the figure tiles: 1u from the text and between rows */
+.tiles{margin-top:var(--s2);row-gap:var(--s2)}
+/* the page's end: 2u from the last block to the frame */
+.inner{padding-bottom:calc(var(--s3) + 1px)}
+@media (max-width:760px){.inner{padding-bottom:calc(var(--s3) + 1px)}}
+/* the list's descriptions run to the body's measure (68ch of the 16.5 px text, so they end where the paragraphs above
+   end), or to the date column where that comes first */
+.main p{max-width:calc(68ch * 16.5 / 15.5)}
+/* the dividers end exactly at the text column's edges (the quill's 2 px overhang belonged to the quill frame) */
+html.hairline .qh{left:0;width:100%}
+
+/* ---------- no single-word last lines ----------
+   The cause: body text carried word-spacing: .05em (a setting made for Archivo), and with
+   word spacing Chrome's text-wrap: pretty gives up. Schibsted Grotesk needs no extra word space. Pretty wrapping now
+   applies to every block of text, balanced wrapping to headings; build.py's no_widows() joins the last two words of
+   each block with a no-break space for the browsers and the cases that still leave one word alone. */
+body{word-spacing:normal}
+.nw{white-space:nowrap}
+p,li,figcaption,dd,dt,td,th,blockquote,summary,.main p,.tlab,.sl,.a4-cap p,.a4-dbi p{text-wrap:pretty}
+h1,h2,h3,h4,h5,.main .t,.a4-cap h2{text-wrap:balance}
+
+/* ---------- capitals for the mono labels of the interface ----------
+   The header's links, the statuses in lists (not the dates), the front page's four steps, the atlas's sidebar and its
+   Description button: Martian Mono in capitals, tracked +0.09em, a pixel smaller, the same weight; as TNPG, the
+   switch, the page and section titles and the decks' interface labels already are. Dates, figures, body text and
+   links in prose keep their case. */
+.topin .navl a:not(.home),.topin .navr a{text-transform:uppercase;letter-spacing:.09em;font-size:12px}
+@media (max-width:960px){.topin .navl a:not(.home),.topin .navr a{font-size:11px}}
+.meta.st{text-transform:uppercase;letter-spacing:.09em;font-size:11.5px}
+.steps a{text-transform:uppercase;letter-spacing:.09em;font-size:12.5px}
+.a4-st,.a4-tog{text-transform:uppercase;letter-spacing:.09em}
+.a4-tog{font:500 11.5px/1 'Martian Mono','JetBrains Mono',monospace}
+.a4-dt{font:500 11.5px/1 'Martian Mono','JetBrains Mono',monospace;text-transform:uppercase;letter-spacing:.09em}
+
+/* ---------- the header balanced ----------
+   Max: "The space here needs to be balanced better as well." TNPG and the switch stand the same distance in from the
+   frame's vertical lines, 24 px (clear of the corner crosshairs; 8 px where the window is narrower); the six links stand three and three,
+   each group hugging the ring at the same gap (22 px); the ring stays in the middle with the line broken round it.
+   Below 935 px, where the two groups and the full switch no longer fit in one row beside the ring, the
+   header takes the phone's pattern: the switch at the left, the ring, the menu button at the right. */
+.topin{--hx:24px;--rg:22px}
+.topin .navl{left:var(--hx);right:calc(50% + var(--m)/2 + var(--rg));justify-content:flex-end;flex-wrap:nowrap}
+.topin .navl a.home{margin-right:auto;margin-left:0}
+.topin .navr{right:var(--hx);left:calc(50% + var(--m)/2 + var(--rg));justify-content:flex-start;flex-wrap:nowrap}
+.topin .navr .nbx{display:contents}
+.topin .navr button.theme{margin-left:auto;margin-right:0}
+/* the switch is [ DARK | LIGHT ] at every width (D | L read as a code). Measured in Chrome, with 19 px gaps at the
+   ring, About on the left and the name optional at the top: the links and the full switch fit down to 988 px at the
+   24 px inset and down to 928 px at the 8 px inset; the breakpoints, 995 and 935 px, keep a few pixels to spare for
+   other browsers' text widths */
+.topin .navr .sw .sx,.topin .navr .sw .sb{display:inline}.topin .navr .sw{font-size:10px;letter-spacing:.1em}.topin .navr .sw .so{padding:4px 5px 3.5px}
+@media (max-width:994px){.topin{--hx:8px}.topin .navl,.topin .navr{gap:0 12px}
+  .topin .navl a:not(.home),.topin .navr a{font-size:11px}}
+@media (max-width:934px){
+.js .navl,.js .navr{display:none}
+.js .topin .sw-ph{display:inline-flex;position:absolute;left:6px;bottom:calc(var(--hd1) - var(--c1) - 12px);padding:3px 2px}
+.js .topin .burger{display:block;position:absolute;right:3px;bottom:calc(var(--hd1) - var(--c1) - 15px);width:33px;height:30px;padding:0}
+.js .menu{display:block}
+}
+@media (min-width:601px) and (max-width:934px){.topin .sw-ph .sx,.topin .sw-ph .sb{display:inline}.topin .sw-ph .sw{font-size:10px;letter-spacing:.1em}.topin .sw-ph .so{padding:4px 5px 3.5px}}
+/* a first section with no divider of its own (it follows the page title's rule): 1u from that rule to its heading */
+.prose .sec.first,.prose > .part:first-child > .sec.first{margin-top:0;padding-top:var(--s2)}
+.prose .sec + ul,.prose .sec + ol{margin-top:calc(var(--s1) + 3px)}
+.prose p + ul,.prose p + ol,.prose ul + p,.prose ol + p{margin-top:var(--s1)}
+/* a table: 1u from the text before it and to the text after it */
+.prose .tw{margin-top:var(--s2);margin-bottom:0}
+.prose .tw + p{margin-top:var(--s2)}
+/* a list straight after a page title: 1u from the title's rule to the first row, as to any first block */
+.ph + .lst.bare{margin-top:calc(var(--s2) - var(--s1))!important}
+/* the pages' own row of links (Our effort, People, How to contribute) are interface labels in mono: capitals, as the header's */
+.links.inline.m a{text-transform:uppercase;letter-spacing:.09em;font-size:12px}
+
+/* ---------- rows of links, list descriptions ---------- */
+/* (the name keeps its rule: on the front page it is not in the header at the top and fades in with the scroll, in
+   step with the mark; on every page it stands only where it fits beside the mark, and comes in with the 0.3 s fade) */
+/* every row of page links (the front page's About row as the About page's own) in the interface's mono capitals */
+.links.inline a{font-family:'Martian Mono','JetBrains Mono',ui-monospace,monospace;text-transform:uppercase;letter-spacing:.09em;font-size:12px}
+/* list rows: the title and its date or status share the first line; the description runs below at the body's
+   measure (68ch of the body text), whatever the width of the date or the status, so every row has the same right edge */
+.row{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:20px;row-gap:0;align-items:baseline}
+.row .main{display:contents}
+.row .main .t{grid-column:1;grid-row:1}
+.row .meta{grid-column:2;grid-row:1}
+.row .main p{grid-column:1 / -1;grid-row:2;margin-top:6px;max-width:calc(68ch * 16.5 / 15.5)}
+.row > .qh{grid-column:1 / -1}
+/* the body's measure as one length: 68ch resolved in the body text's own font, so a description's right edge is the
+   paragraph's exactly */
+@property --mch{syntax:'<length>';inherits:true;initial-value:680px}
+body{--mch:68ch}
+.row .main p{max-width:var(--mch)}
+
+/* ---------- the figure tiles hug their figures (Max, 2026-12-10: "lots of empty space in these") ----------
+   Each tile is its figure and its label with half a unit all round, and its brackets sit at that edge; the figure's
+   box is cut at the digits' top and the label's at its last baseline, so the half unit is what the eye measures on
+   all four sides. The four tiles take one width, the widest tile's: a grid as wide as its content sizes its 1fr
+   tracks to its widest item. They stand two by two at every width, because one row with one-line labels needs
+   1,302 px and the column is 650; where the column is narrower than the two (a phone), the labels wrap and each
+   tile is as tall as its own words. */
+.tiles,.cols .tiles{width:max-content;max-width:100%;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--s2);align-items:start}
+.stat{padding:var(--s1);gap:var(--s0)}
+.stat .tnum{text-box:trim-start cap alphabetic;padding-top:.12em;margin-top:-.12em}
+.stat .tlab{text-box:trim-end cap alphabetic;padding-bottom:.32em;margin-bottom:-.32em}
+/* on a phone the column is narrower than two of the widest tile: the figures and labels step down so that the
+   widest unbreakable runs ("1,691,629", "production source") still fit half the column, and the tiles keep one
+   width; where even that does not fit (a column under 311 px, phones narrower than 386 px), the four stand in one
+   column, each label on one line */
+@media (max-width:460px){.tiles,.cols .tiles{gap:var(--s1)}.stat .tnum{font-size:28px}.stat .tlab{font-size:11px}}
+@media (max-width:385px){.tiles,.cols .tiles{grid-template-columns:minmax(0,1fr)}}
+/* ---------- the note behind an asterisk, in the frame's language ----------
+   The box is a hairline in the frame's grey (--brk), square, on the page's own ground, in the body's face, with the
+   spacing scale's half unit inside; no label, no shadow. The asterisk takes the links' blue and answers the pointer
+   as they do. The fade, the drop and the placement are set above. */
+.astn{border:1px solid var(--brk);border-radius:0;box-shadow:none;background:var(--paper);color:var(--ink);
+  font:400 14.5px/1.55 'Schibsted Grotesk','Archivo',system-ui,sans-serif;padding:var(--s1) calc(var(--s1) + 3px)}
+.astn a{text-decoration:none}
+.ast{font-family:'Schibsted Grotesk','Archivo',system-ui,sans-serif;border-radius:0}
 .tiles li:nth-child(1) .stat::before{border-image-source:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='100' viewBox='0 0 200 100'%3E%3Cpath fill='%23111111' d='M81.4,3.4L86.5,3L91.6,3.1L96.6,3.1L101.7,3.1L106.8,3.1L111.8,3.2L116.9,3.2L122,3.3L127,3.3L132.1,3.2L137.2,3.1L142.2,3L147.3,3L152.4,3L157.4,3L162.5,3L167.6,3.1L172.6,3.1L177.7,3.1L182.8,3.1L187.8,3.2L192.9,3.2L195,3.2L196.3,3.7L196.8,5L196.8,6.4L196.7,11.4L196.7,16.5L196.6,21.6L196.6,26.6L196.5,31.7L196.5,36.8L196.4,41.8L196.4,46.9L196.4,52L196.4,57L196.4,62.1L196.3,67.2L196.4,72.2L196.5,77.3L196.6,82.4L196.6,87.4L196.6,92.5L196.6,95L196.1,96.1L195,96.6L194,96.6L189,96.5L183.9,96.5L178.8,96.5L173.8,96.5L168.7,96.6L163.6,96.6L158.6,96.7L153.5,96.6L148.4,96.6L143.4,96.5L138.3,96.4L133.2,96.4L128.2,96.4L123.1,96.5L118,96.6L113,96.7L107.9,96.6L102.8,96.6L97.8,96.5L92.7,96.5L87.6,96.4L82.6,96.4L77.5,96.4L72.5,96.3L67.4,96.3L62.3,96.3L57.3,96.4L52.2,96.4L47.1,96.4L42.1,96.4L37,96.3L31.9,96.2L26.9,96.1L21.8,96.1L16.7,96.1L11.7,96.1L6.6,96.2L5,96.4L3.9,96.1L3.3,95L3,93.1L3.2,88L3.2,83L3.2,77.9L3.2,72.8L3.2,67.8L3.2,62.7L3.2,57.7L3.3,52.6L3.3,47.5L3.2,42.5L3.2,37.4L3.1,32.3L3.1,27.3L3.1,22.2L3.2,17.1L3.2,12.1L3.2,7L3.2,5L3.7,3.7L5,3.2L6.5,3.2L11.6,3.2L16.6,3.3L21.7,3.3L26.8,3.3L31.8,3.3L36.9,3.2L42,3.2L47,3.1L52.1,3.2L57.1,3.2L62.2,3.3L67.3,3.4L72.3,3.5L77.4,3.5L82.5,3.6L87.5,3.6L92.6,3.6L92.6,4L87.5,4L82.5,4L77.4,4.1L72.3,4.2L67.3,4.2L62.2,4.2L57.1,4.2L52.1,4.1L47,4.1L42,4.2L36.9,4.2L31.8,4.3L26.8,4.3L21.7,4.4L16.6,4.4L11.6,4.4L6.5,4.4L5,4.4L4.6,4.6L4.4,5L4.4,7L4.4,12.1L4.4,17.1L4.3,22.2L4.3,27.3L4.4,32.3L4.4,37.4L4.5,42.5L4.5,47.5L4.5,52.6L4.5,57.7L4.4,62.7L4.4,67.8L4.4,72.8L4.4,77.9L4.5,83L4.5,88L4.7,93.1L4.6,95L4.7,95.3L5,95.4L6.6,95.4L11.7,95.4L16.7,95.4L21.8,95.3L26.9,95.3L31.9,95.4L37,95.5L42.1,95.6L47.1,95.6L52.2,95.5L57.3,95.5L62.3,95.4L67.4,95.3L72.5,95.3L77.5,95.4L82.6,95.4L87.6,95.4L92.7,95.4L97.8,95.4L102.8,95.5L107.9,95.5L113,95.5L118,95.5L123.1,95.4L128.2,95.3L133.2,95.2L138.3,95.3L143.4,95.3L148.4,95.5L153.5,95.5L158.6,95.6L163.6,95.6L168.7,95.5L173.8,95.5L178.8,95.5L183.9,95.5L189,95.5L194,95.6L195,95.6L195.4,95.4L195.6,95L195.6,92.5L195.6,87.4L195.6,82.4L195.4,77.3L195.4,72.2L195.3,67.2L195.3,62.1L195.3,57L195.3,52L195.3,46.9L195.3,41.8L195.3,36.8L195.4,31.7L195.4,26.6L195.4,21.6L195.4,16.5L195.5,11.4L195.5,6.4L195.5,5L195.4,4.6L195,4.5L192.9,4.5L187.8,4.5L182.8,4.5L177.7,4.5L172.6,4.4L167.6,4.4L162.5,4.4L157.4,4.4L152.4,4.3L147.3,4.3L142.2,4.3L137.2,4.4L132.1,4.5L127,4.6L122,4.5L116.9,4.5L111.8,4.4L106.8,4.4L101.7,4.3L96.6,4.3L91.6,4.2L86.5,4.2L81.4,3.8Z'/%3E%3C/svg%3E")}
 .tiles li:nth-child(2) .stat::before{border-image-source:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='100' viewBox='0 0 200 100'%3E%3Cpath fill='%23111111' d='M108.7,3.8L113.8,3.2L118.8,3.3L123.9,3.4L129,3.4L134,3.4L139.1,3.4L144.1,3.5L149.2,3.5L154.2,3.5L159.3,3.4L164.3,3.3L169.4,3.3L174.4,3.2L179.5,3.2L184.6,3.2L189.6,3.2L194.7,3.2L195,3.2L196.3,3.7L196.8,5L196.8,8.1L196.8,13.2L196.7,18.3L196.7,23.3L196.7,28.4L196.7,33.4L196.8,38.5L196.8,43.5L196.8,48.6L196.8,53.6L196.9,58.7L197,63.7L197.1,68.8L197.1,73.9L197.1,78.9L197.1,84L197.1,89L197.1,94.1L197.1,95L196.5,96.5L195,97.1L192.4,97.1L187.4,97L182.3,96.9L177.3,96.9L172.2,96.9L167.2,96.9L162.1,96.9L157.1,96.9L152,97.9L147,97.6L141.9,97.5L136.8,97.5L131.8,97.5L126.7,97.4L121.7,97.4L116.6,97.3L111.6,97.3L106.5,97.3L101.5,97.3L96.4,97.4L91.4,97.4L86.3,97.4L81.2,97.4L76.2,97.3L71.1,97.2L66.1,97.2L61,97.1L56,97.1L50.9,97.2L45.9,97.2L40.8,97.2L35.8,97.1L30.7,97L25.6,97L20.6,96.9L15.5,96.9L10.5,96.9L5.4,96.8L5,96.8L3.7,96.3L3.2,95L3.2,91.9L3.2,86.9L3.2,81.8L3.3,76.8L3.3,71.7L3.3,66.7L3.3,61.6L3.3,56.6L3.3,51.5L3.3,46.5L3.2,41.4L3.2,36.3L3.2,31.3L3.1,26.2L3.1,21.2L3.2,16.1L3.3,11.1L3.3,6L3.4,5L3.8,3.8L5,3.4L7.5,3.4L12.5,3.4L17.6,3.3L22.6,3.3L27.7,3.2L32.7,3.2L37.8,3.2L42.8,3.2L47.9,3.2L53,3.3L58,3.3L63.1,3.3L68.1,3.4L73.2,3.4L78.2,3.4L83.3,3.4L88.3,3.3L93.4,3.3L98.4,3.3L103.5,3.4L108.6,3.6L113.6,3.7L118.7,3.7L118.7,4.1L113.6,4.1L108.6,4.1L103.5,4.1L98.4,4.1L93.4,4.2L88.3,4.3L83.3,4.3L78.2,4.4L73.2,4.4L68.1,4.4L63.1,4.4L58,4.3L53,4.3L47.9,4.3L42.8,4.3L37.8,4.4L32.7,4.4L27.7,4.4L22.6,4.4L17.6,4.5L12.5,4.5L7.5,4.5L5,4.5L4.7,4.7L4.5,5L4.5,6L4.4,11.1L4.3,16.1L4.3,21.2L4.3,26.2L4.3,31.3L4.3,36.3L4.4,41.4L4.4,46.5L4.4,51.5L4.4,56.6L4.4,61.6L4.4,66.7L4.4,71.7L4.4,76.8L4.3,81.8L4.3,86.9L4.3,91.9L4.3,95L4.5,95.5L5,95.7L5.4,95.7L10.5,95.7L15.5,95.7L20.6,95.7L25.6,95.8L30.7,95.8L35.8,95.8L40.8,95.8L45.9,95.8L50.9,95.8L56,95.7L61,95.7L66.1,95.7L71.1,95.7L76.2,95.8L81.2,95.8L86.3,95.9L91.4,95.9L96.4,95.8L101.5,95.7L106.5,95.7L111.6,95.7L116.6,95.8L121.7,95.8L126.7,95.9L131.8,95.9L136.8,95.9L141.9,95.9L147,95.9L152,95.6L157.1,95.9L162.1,95.9L167.2,95.9L172.2,95.9L177.3,95.9L182.3,95.9L187.4,96L192.4,96L195,96L195.7,95.7L196,95L196,94.1L196,89L196.1,84L196.1,78.9L196.1,73.9L196,68.8L196,63.7L195.9,58.7L195.9,53.6L195.8,48.6L195.8,43.5L195.8,38.5L195.8,33.4L195.8,28.4L195.8,23.3L195.8,18.3L195.8,13.2L195.8,8.1L195.8,5L195.6,4.4L195,4.2L194.7,4.2L189.6,4.2L184.6,4.2L179.5,4.3L174.4,4.3L169.4,4.4L164.3,4.5L159.3,4.6L154.2,4.7L149.2,4.8L144.1,4.8L139.1,4.8L134,4.8L129,4.9L123.9,4.9L118.8,4.8L113.8,4.8L108.7,4.2Z'/%3E%3C/svg%3E")}
 .tiles li:nth-child(3) .stat::before{border-image-source:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='100' viewBox='0 0 200 100'%3E%3Cpath fill='%23111111' d='M43.5,4.4L48.6,3.7L53.7,3.7L58.8,3.6L63.8,3.6L68.9,3.6L74,3.6L79.1,3.7L84.2,3.7L89.2,3.7L94.3,3.7L99.4,3.8L104.5,3.8L109.6,3.8L114.7,3.8L119.7,3.8L124.8,3.8L129.9,3.7L135,3.8L140.1,3.8L145.2,3.9L150.2,4L155.3,4L160.4,4.1L165.5,4.1L170.6,4.1L175.6,4.1L180.7,4.1L185.8,4L190.9,4L195,3.9L195.8,4.2L195.9,4.4L196.1,5L196.1,9.5L196.1,14.6L196.1,19.7L196.1,24.7L196.1,29.8L196,34.9L195.9,40L195.8,45.1L195.7,50.1L195.7,55.2L195.8,60.3L196,65.4L196,70.5L196,75.6L196,80.6L195.9,85.7L195.8,90.8L195.8,95L195.6,95.6L195.5,95.6L195,95.8L190.6,95.9L185.5,96L180.4,96.1L175.4,96.2L170.3,96.2L165.2,96.2L160.1,96.1L155,96.1L149.9,96.1L144.9,96.1L139.8,96.1L134.7,96L129.6,96L124.5,96.1L119.5,96.1L114.4,96.2L109.3,96.3L104.2,96.3L99.1,96.2L94,96.2L89,96.2L83.9,96.2L78.8,96.2L73.7,96.2L68.6,96.2L63.5,96.2L58.5,96.2L53.4,96.3L48.3,96.3L43.2,96.3L38.1,96.3L33.1,96.3L28,96.3L22.9,96.3L17.8,96.3L12.7,96.3L7.6,96.2L5,96.1L4.2,95.8L3.9,95L3.9,94.1L3.9,89.1L3.9,84L3.7,78.9L3.6,73.8L3.5,68.7L3.5,63.6L3.6,58.6L3.6,53.5L3.7,48.4L3.7,43.3L3.6,38.2L3.5,33.1L3.3,28.1L3.3,23L3.3,17.9L3.3,12.8L3.3,7.7L3.4,5L3.8,3.8L5,3.4L5.8,3.4L10.9,3.3L15.9,3.3L21,3.3L26.1,3.3L31.2,3.4L36.3,3.4L41.4,3.5L46.4,3.6L51.5,3.6L51.5,4L46.4,4L41.4,4L36.3,4.1L31.2,4.2L26.1,4.2L21,4.2L15.9,4.2L10.9,4.2L5.8,4.2L5,4.2L4.5,4.5L4.2,5L4.2,7.7L4.2,12.8L4.1,17.9L4.1,23L4.2,28.1L4.3,33.1L4.4,38.2L4.5,43.3L4.5,48.4L4.4,53.5L4.4,58.6L4.3,63.6L4.4,68.7L4.5,73.8L4.6,78.9L4.8,84L4.8,89.1L4.9,94.1L4.8,95L4.9,95.1L5,95.2L7.6,95.2L12.7,95.3L17.8,95.3L22.9,95.3L28,95.2L33.1,95.2L38.1,95.2L43.2,95.2L48.3,95.1L53.4,95.1L58.5,95L63.5,95L68.6,95L73.7,95L78.8,95L83.9,95L89,95L94,95L99.1,95L104.2,95L109.3,95L114.4,95L119.5,94.9L124.5,94.9L129.6,94.8L134.7,94.8L139.8,94.8L144.9,94.9L149.9,94.9L155,94.9L160.1,94.9L165.2,94.9L170.3,94.9L175.4,94.9L180.4,94.9L185.5,94.8L190.6,94.6L195,94.6L194.7,94.7L194.7,94.7L194.6,95L194.6,90.8L194.7,85.7L194.7,80.6L194.8,75.6L194.8,70.5L194.7,65.4L194.6,60.3L194.5,55.2L194.5,50.1L194.5,45.1L194.6,40L194.7,34.9L194.8,29.8L194.8,24.7L194.8,19.7L194.7,14.6L194.7,9.5L194.7,5L194.8,5.2L194.8,5.2L195,5.3L190.9,5.4L185.8,5.5L180.7,5.6L175.6,5.6L170.6,5.6L165.5,5.6L160.4,5.6L155.3,5.6L150.2,5.6L145.2,5.5L140.1,5.4L135,5.4L129.9,5.3L124.8,5.4L119.7,5.4L114.7,5.4L109.6,5.4L104.5,5.4L99.4,5.4L94.3,5.4L89.2,5.4L84.2,5.3L79.1,5.3L74,5.3L68.9,5.3L63.8,5.3L58.8,5.3L53.7,5.4L48.6,5.5L43.5,4.8Z'/%3E%3C/svg%3E")}

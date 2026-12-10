@@ -59,7 +59,31 @@
     var dark = current() === 'dark' ? 'true' : 'false';
     var buttons = document.querySelectorAll('.theme');
     for (var i = 0; i < buttons.length; i++) buttons[i].setAttribute('aria-checked', dark);
+    placeKnobs();
   }
+  /* the inverted block of [ DARK | LIGHT ] is its own element; it takes the place and size of the active
+     half, and slides there (the stylesheet's transition, or the view transition the click starts) */
+  function placeKnobs(still) {
+    var sws = document.querySelectorAll('.theme .sw');
+    for (var i = 0; i < sws.length; i++) {
+      var sw = sws[i], btn = sw.closest('.theme'), k = sw.querySelector('.sk');
+      var a = sw.querySelector(btn.getAttribute('aria-checked') === 'true' ? '.sd' : '.sl');
+      if (!k || !a || !a.offsetWidth) continue;
+      if (still || !sw.classList.contains('sk-on')) sw.classList.add('sk-np');
+      sw.style.setProperty('--kx', a.offsetLeft + 'px'); sw.style.setProperty('--ky', a.offsetTop + 'px');
+      sw.style.setProperty('--kw', a.offsetWidth + 'px'); sw.style.setProperty('--kh', a.offsetHeight + 'px');
+      sw.classList.add('sk-on');
+      if (sw.classList.contains('sk-np')) { void k.offsetWidth; sw.classList.remove('sk-np'); }
+    }
+  }
+  window.addEventListener('resize', function () { placeKnobs(true); });
+  window.addEventListener('load', function () { placeKnobs(true); });
+  /* the words change size when their font arrives or the row changes (D | L at 601 to 960 px): place the block again */
+  if (window.ResizeObserver) document.addEventListener('DOMContentLoaded', function () {
+    var ro = new ResizeObserver(function () { placeKnobs(true); }), w = document.querySelectorAll('.theme .so');
+    for (var i = 0; i < w.length; i++) ro.observe(w[i]);
+  });
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(function () { placeKnobs(true); });
 
   /* ---- 2. scroll: --p sizes the mark and --q the upper ornaments; both run from 0 to 1 over RANGE pixels. (Short
      pages get room at their foot from the stylesheet, so the mark can always settle.) ---- */
@@ -621,7 +645,8 @@
       var kids = navl.children, w = 0;
       for (var i = 0; i < kids.length; i++) {
         var cs = window.getComputedStyle(kids[i]);
-        w += kids[i].getBoundingClientRect().width + (parseFloat(cs.marginLeft) || 0) + (parseFloat(cs.marginRight) || 0);
+        /* (the name is pushed to the row's far end by an automatic margin, which is room, not width) */
+        w += kids[i].getBoundingClientRect().width + (kids[i].classList.contains('home') ? 0 : (parseFloat(cs.marginLeft) || 0) + (parseFloat(cs.marginRight) || 0));
       }
       return Math.ceil(w + (parseFloat(window.getComputedStyle(navl).columnGap) || 0) * (kids.length - 1)) + 1;
     }
@@ -1232,9 +1257,23 @@
       buttons[i].hidden = false;
       buttons[i].addEventListener('click', function () {
         var next = current() === 'dark' ? 'light' : 'dark';
-        root.setAttribute('data-theme', next);
-        try { localStorage.setItem(KEY, next); } catch (e) {}
-        labelAll();
+        function apply() {
+          root.setAttribute('data-theme', next);
+          try { localStorage.setItem(KEY, next); } catch (e) {}
+          labelAll();
+        }
+        /* with view transitions the block and the two words get layers of their own, so the block
+           slides under the words while they and the page crossfade (200 ms); at once under reduced motion */
+        var sw = this.querySelector('.sw');
+        if (!document.startViewTransition || quiet() || !sw) { apply(); return; }
+        var parts = [sw.querySelector('.sk'), sw.querySelector('.sd'), sw.querySelector('.sl')], names = ['tnpg-sk', 'tnpg-sd', 'tnpg-sl'];
+        for (var j = 0; j < parts.length; j++) if (parts[j]) parts[j].style.viewTransitionName = names[j];
+        root.classList.add('vt-theme');
+        var t = document.startViewTransition(apply);
+        t.finished.catch(function () {}).then(function () {
+          root.classList.remove('vt-theme');
+          for (var j = 0; j < parts.length; j++) if (parts[j]) parts[j].style.viewTransitionName = '';
+        });
       });
     }
     labelAll();
