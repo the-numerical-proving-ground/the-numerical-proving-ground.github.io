@@ -436,6 +436,24 @@ a.sq::after{content:"";position:absolute;inset:-8.5px}
 /* ---------- front page: the elaboration under the name, the figures band, the connecting text ---------- */
 .lede{max-width:62ch;margin:-8px auto 0}
 .lede p{margin:0 0 12px;font-size:17px;line-height:1.6;text-wrap:pretty}
+/* A note behind an asterisk (Max, 2026-12-10: the front page's survey sentence is dated by one). The asterisk stays
+   on the line of the word before it and is drawn in the links' blue; it is a button that opens the note, a popover.
+   Without the script the note opens in the middle of the window (the browser's own place for a popover); with it,
+   site.js places the box under the asterisk (.placed). The box fades in and drops a few pixels into place, and fades
+   out when it closes; at once with reduced motion. */
+.astw{white-space:nowrap}
+.ast{appearance:none;border:0;background:none;margin:0 0 0 .06em;padding:0 .14em;font:inherit;font-weight:600;font-size:.82em;
+  line-height:1;vertical-align:.42em;color:var(--hg0);cursor:pointer;border-radius:2px}
+.ast:hover,.ast[aria-expanded="true"]{color:var(--ink)}
+.ast:focus-visible{outline:2px solid var(--hg0);outline-offset:1px}
+.astn{box-sizing:border-box;width:min(320px,calc(100vw - 24px));padding:12px 14px;border:1px solid var(--rule);
+  background:var(--paper);color:var(--ink);font-size:14.5px;line-height:1.55;text-align:left;text-wrap:pretty;
+  opacity:0;transform:translateY(-6px);
+  transition:opacity .22s ease-out,transform .22s cubic-bezier(.2,.7,.2,1),overlay .22s allow-discrete,display .22s allow-discrete}
+.astn:popover-open{opacity:1;transform:none}
+@starting-style{.astn:popover-open{opacity:0;transform:translateY(-6px)}}
+.astn.placed{position:absolute;inset:auto;margin:0}
+@media (prefers-reduced-motion:reduce){.astn{transition:none;transform:none}}
 .stats .sec{margin-top:56px}
 /* The figures are tiles: each is a link to where the figure is explained, in a box that the quill has drawn (Max,
    2026-11-15), with square corners as the frame's (Max, 2026-11-26). The box is a picture laid over the tile's edge and cut in nine: the corners

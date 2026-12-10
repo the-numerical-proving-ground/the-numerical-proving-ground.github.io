@@ -1192,6 +1192,39 @@
     window.addEventListener('pageshow', function (e) { if (e.persisted) set(false); });
   }
 
+  /* ---- 8. a note behind an asterisk ----
+     The asterisk is a button that opens its note as a popover: the browser opens and closes it (the asterisk again,
+     Escape, a click elsewhere). Here the box is only placed: just under the asterisk, as wide as the stylesheet says
+     and inside the window, or above the asterisk where the window has no room under it. Without this the browser
+     shows the note in the middle of the window. */
+  function wireNotes() {
+    if (!('popover' in HTMLElement.prototype)) return;
+    var notes = document.querySelectorAll('.astn[popover]');
+    if (!notes.length) return;
+    function place(box) {
+      var btn = document.querySelector('[popovertarget="' + box.id + '"]');
+      if (!btn) return;
+      var r = btn.getBoundingClientRect(), vw = document.documentElement.clientWidth;
+      var w = Math.min(320, vw - 24);
+      box.classList.add('placed');
+      box.style.left = (Math.max(12, Math.min(r.left - 14, vw - 12 - w)) + window.scrollX) + 'px';
+      box.style.top = (r.bottom + 8 + window.scrollY) + 'px';
+      return r;
+    }
+    function flip(box) {   /* once open, the box has a height: above the asterisk if it would leave the window */
+      var btn = document.querySelector('[popovertarget="' + box.id + '"]');
+      var r = btn.getBoundingClientRect(), b = box.getBoundingClientRect();
+      if (b.bottom > window.innerHeight - 8 && r.top - b.height - 8 > 8) box.style.top = (r.top - 8 - b.height + window.scrollY) + 'px';
+    }
+    for (var i = 0; i < notes.length; i++) {
+      notes[i].addEventListener('beforetoggle', function (e) { if (e.newState === 'open') place(e.target); });
+      notes[i].addEventListener('toggle', function (e) { if (e.newState === 'open') flip(e.target); });
+    }
+    window.addEventListener('resize', function () {
+      for (var j = 0; j < notes.length; j++) if (notes[j].matches(':popover-open')) { place(notes[j]); flip(notes[j]); }
+    });
+  }
+
   document.addEventListener('DOMContentLoaded', function () {
     wireMenu();   /* first: on a phone it is the way to the sections */
     var buttons = document.querySelectorAll('.theme');
@@ -1216,5 +1249,6 @@
     wireSide();
     wireSteps();
     wireStick();
+    wireNotes();
   });
 })();
